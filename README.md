@@ -1,12 +1,31 @@
-# rector-contribute
+![](https://heatbadger.now.sh/github/readme/Roman3349/rector-contribute/)
 
-[![Tests](https://github.com/Roman3349/rector-contribute/actions/workflows/tests.yml/badge.svg)](https://github.com/Roman3349/rector-contribute/actions/workflows/tests.yml)
+<p align=center>
+  <a href="https://github.com/Roman3349/rector-contribute/actions"><img src="https://badgen.net/github/checks/Roman3349/rector-contribute/master"></a>
+  <a href="https://github.com/Roman3349/rector-contribute/blob/master/composer.json"><img src="https://badgen.net/badge/php/%3E=8.2/blue"></a>
+  <a href="https://github.com/Roman3349/rector-contribute/blob/master/LICENSE"><img src="https://badgen.net/github/license/Roman3349/rector-contribute"></a>
+</p>
+<p align=center>
+  <a href="https://bit.ly/ctteg"><img src="https://badgen.net/badge/support/gitter/cyan"></a>
+  <a href="https://bit.ly/cttfo"><img src="https://badgen.net/badge/support/forum/yellow"></a>
+  <a href="https://contributte.org/partners.html"><img src="https://badgen.net/badge/sponsor/donations/F96854"></a>
+</p>
+
+<p align=center>
+Website 🚀 <a href="https://contributte.org">contributte.org</a> | Contact 👨🏻‍💻 <a href="https://f3l1x.io">f3l1x.io</a> | Twitter 🐦 <a href="https://twitter.com/contributte">@contributte</a>
+</p>
 
 [Rector](https://getrector.com) rules for upgrading [Contributte](https://contributte.org) packages.
 
+## Versions
+
+| State | Version      | Branch   | Rector | PHP     |
+|-------|--------------|----------|--------|---------|
+| dev   | `dev-master` | `master` | 2.9.3+ | `>=8.2` |
+
 ## Installation
 
-The package is not published on Packagist, add the repository to `composer.json` first.
+To install the latest version of `roman3349/rector-contribute` use [Composer](https://getcomposer.org). The package is not published on Packagist yet, so add its repository first.
 
 ```bash
 composer config repositories.rector-contribute vcs https://github.com/Roman3349/rector-contribute
@@ -102,8 +121,15 @@ What is left to you:
 
 ## Development
 
-```bash
-make install
-make tests
-make qa
-```
+See [how to contribute](https://contributte.org/contributing.html) to this package.
+
+This package is currently maintained by:
+
+<a href="https://github.com/Roman3349">
+  <img width="80" height="80" src="https://avatars.githubusercontent.com/Roman3349?s=80">
+</a>
+
+-----
+
+Consider to [support](https://contributte.org/partners.html) **contributte** development team.
+Also thank you for using this package.
