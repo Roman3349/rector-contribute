@@ -1,0 +1,175 @@
+[
+    {
+        "handler": {
+            "class": "Tests\\Rules\\Apitte\\Rector\\ClassMethod\\AnnotationsToAttributesRector\\Fixture\\Strings",
+            "method": "b"
+        },
+        "id": null,
+        "tags": {
+            "version": "1",
+            "0": null
+        },
+        "methods": [
+            "POST"
+        ],
+        "mask": "/old/b",
+        "parameters": [],
+        "responses": {
+            "200": {
+                "code": "200",
+                "description": "ok"
+            }
+        },
+        "negotiations": [],
+        "attributes": {
+            "pattern": "/old/b"
+        },
+        "openApi": {
+            "controller": [],
+            "method": []
+        }
+    },
+    {
+        "handler": {
+            "class": "Tests\\Rules\\Apitte\\Rector\\ClassMethod\\AnnotationsToAttributesRector\\Fixture\\Strings",
+            "method": "c"
+        },
+        "id": null,
+        "tags": {
+            "version": "1",
+            "0": null
+        },
+        "methods": [
+            "GET"
+        ],
+        "mask": "/old/c",
+        "parameters": [],
+        "responses": [],
+        "negotiations": [],
+        "attributes": {
+            "pattern": "/old/c"
+        },
+        "openApi": {
+            "controller": [],
+            "method": []
+        }
+    },
+    {
+        "handler": {
+            "class": "Tests\\Rules\\Apitte\\Rector\\ClassMethod\\AnnotationsToAttributesRector\\Fixture\\Strings",
+            "method": "d"
+        },
+        "id": null,
+        "tags": {
+            "version": "1",
+            "0": null
+        },
+        "methods": [
+            "GET"
+        ],
+        "mask": "/old/d",
+        "parameters": [],
+        "responses": [],
+        "negotiations": [],
+        "attributes": {
+            "pattern": "/old/d"
+        },
+        "openApi": {
+            "controller": [],
+            "method": {
+                "summary": "Quoted",
+                "parameters": [
+                    {
+                        "name": "x",
+                        "in": "query"
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Text * with star"
+                    }
+                }
+            }
+        },
+        "requestBody": {
+            "description": "Only description",
+            "required": false,
+            "validation": true,
+            "entity": null
+        }
+    },
+    {
+        "handler": {
+            "class": "Tests\\Rules\\Apitte\\Rector\\ClassMethod\\AnnotationsToAttributesRector\\Fixture\\Strings",
+            "method": "a"
+        },
+        "id": ".1",
+        "tags": {
+            "version": "1",
+            "0": null
+        },
+        "methods": [
+            "GET"
+        ],
+        "mask": "/old/{id}",
+        "parameters": {
+            "id": {
+                "name": "id",
+                "type": "int",
+                "description": "123",
+                "in": "path",
+                "required": true,
+                "allowEmpty": false,
+                "deprecated": false,
+                "enum": null
+            },
+            "42": {
+                "name": "42",
+                "type": "string",
+                "description": "Multi\n       line text",
+                "in": "query",
+                "required": true,
+                "allowEmpty": false,
+                "deprecated": false,
+                "enum": [
+                    "10",
+                    "20"
+                ]
+            },
+            "cb": {
+                "name": "cb",
+                "type": "string",
+                "description": "Příliš žluťoučký {a}, (b), @Response and })",
+                "in": "query",
+                "required": true,
+                "allowEmpty": false,
+                "deprecated": false,
+                "enum": null
+            }
+        },
+        "responses": {
+            "200": {
+                "code": "200",
+                "description": "200",
+                "entity": "App\\\\User"
+            },
+            "201": {
+                "code": "201",
+                "description": "App\\User[]",
+                "entity": "App\\User[]"
+            },
+            "default": {
+                "code": "default",
+                "description": "$var {$x} \\n"
+            }
+        },
+        "negotiations": [],
+        "attributes": {
+            "pattern": "/old/(?P<id>[^/]+)"
+        },
+        "openApi": {
+            "controller": [],
+            "method": []
+        }
+    }
+]

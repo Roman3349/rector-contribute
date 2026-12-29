@@ -1,0 +1,11 @@
+# IDE
+/.idea
+
+# Composer
+/vendor
+/composer.lock
+
+# Tests
+/.phpunit.cache
+/coverage
+/coverage.xml

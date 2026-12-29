@@ -1,0 +1,256 @@
+[
+    {
+        "handler": {
+            "class": "Tests\\Rules\\Apitte\\Rector\\ClassMethod\\AnnotationsToAttributesRector\\Fixture\\Users",
+            "method": "mixed"
+        },
+        "id": null,
+        "tags": {
+            "Users": "User management",
+            "nice": null
+        },
+        "methods": [
+            "GET"
+        ],
+        "mask": "/users/mixed/{userId}",
+        "parameters": {
+            "userId": {
+                "name": "userId",
+                "type": "int",
+                "description": "User ID",
+                "in": "path",
+                "required": true,
+                "allowEmpty": false,
+                "deprecated": false,
+                "enum": null
+            }
+        },
+        "responses": [],
+        "negotiations": [],
+        "attributes": {
+            "pattern": "/users/mixed/(?P<userId>[^/]+)"
+        },
+        "openApi": {
+            "controller": {
+                "tags": [
+                    {
+                        "name": "Users",
+                        "description": "User management"
+                    }
+                ]
+            },
+            "method": []
+        }
+    },
+    {
+        "handler": {
+            "class": "Tests\\Rules\\Apitte\\Rector\\ClassMethod\\AnnotationsToAttributesRector\\Fixture\\Users",
+            "method": "single"
+        },
+        "id": null,
+        "tags": {
+            "Users": "User management",
+            "nice": null
+        },
+        "methods": [
+            "GET"
+        ],
+        "mask": "/users/single",
+        "parameters": {
+            "q": {
+                "name": "q",
+                "type": "string",
+                "description": null,
+                "in": "query",
+                "required": true,
+                "allowEmpty": false,
+                "deprecated": false,
+                "enum": null
+            }
+        },
+        "responses": {
+            "200": {
+                "code": "200",
+                "description": "Named"
+            }
+        },
+        "negotiations": [
+            {
+                "suffix": "json",
+                "default": false,
+                "renderer": null
+            }
+        ],
+        "attributes": {
+            "pattern": "/users/single"
+        },
+        "openApi": {
+            "controller": {
+                "tags": [
+                    {
+                        "name": "Users",
+                        "description": "User management"
+                    }
+                ]
+            },
+            "method": []
+        }
+    },
+    {
+        "handler": {
+            "class": "Tests\\Rules\\Apitte\\Rector\\ClassMethod\\AnnotationsToAttributesRector\\Fixture\\Users",
+            "method": "detail"
+        },
+        "id": "users.detail",
+        "tags": {
+            "Users": "User management",
+            "nice": null,
+            "detail": null
+        },
+        "methods": [
+            "GET"
+        ],
+        "mask": "/users/{id}",
+        "parameters": {
+            "id": {
+                "name": "id",
+                "type": "int",
+                "description": "User ID",
+                "in": "path",
+                "required": true,
+                "allowEmpty": false,
+                "deprecated": false,
+                "enum": null
+            },
+            "limit": {
+                "name": "limit",
+                "type": "int",
+                "description": "Limit (max. 100), e.g. {10}",
+                "in": "query",
+                "required": false,
+                "allowEmpty": true,
+                "deprecated": true,
+                "enum": null
+            },
+            "sort": {
+                "name": "sort",
+                "type": "string",
+                "description": null,
+                "in": "query",
+                "required": false,
+                "allowEmpty": false,
+                "deprecated": false,
+                "enum": [
+                    "asc",
+                    "desc"
+                ]
+            },
+            "size": {
+                "name": "size",
+                "type": "int",
+                "description": null,
+                "in": "query",
+                "required": false,
+                "allowEmpty": false,
+                "deprecated": false,
+                "enum": [
+                    10,
+                    20
+                ]
+            }
+        },
+        "responses": {
+            "200": {
+                "code": "200",
+                "description": "Success",
+                "entity": "App\\User"
+            },
+            "404": {
+                "code": "404",
+                "description": "It's not found, see \"docs\""
+            },
+            "4XX": {
+                "code": "4XX",
+                "description": "Other error"
+            },
+            "default": {
+                "code": "default",
+                "description": "Default",
+                "entity": "Apitte\\Core\\Schema\\EndpointParameter"
+            }
+        },
+        "negotiations": [],
+        "attributes": {
+            "pattern": "/users/(?P<id>[^/]+)"
+        },
+        "openApi": {
+            "controller": {
+                "tags": [
+                    {
+                        "name": "Users",
+                        "description": "User management"
+                    }
+                ]
+            },
+            "method": {
+                "summary": "Get user",
+                "description": "It's a user"
+            }
+        }
+    },
+    {
+        "handler": {
+            "class": "Tests\\Rules\\Apitte\\Rector\\ClassMethod\\AnnotationsToAttributesRector\\Fixture\\Users",
+            "method": "create"
+        },
+        "id": null,
+        "tags": {
+            "Users": "User management",
+            "nice": null
+        },
+        "methods": [
+            "POST",
+            "PUT"
+        ],
+        "mask": "/users",
+        "parameters": [],
+        "responses": {
+            "201": {
+                "code": "201",
+                "description": "Created"
+            }
+        },
+        "negotiations": [
+            {
+                "suffix": "json",
+                "default": true,
+                "renderer": null
+            },
+            {
+                "suffix": "csv",
+                "default": false,
+                "renderer": "App\\Renderer"
+            }
+        ],
+        "attributes": {
+            "pattern": "/users"
+        },
+        "openApi": {
+            "controller": {
+                "tags": [
+                    {
+                        "name": "Users",
+                        "description": "User management"
+                    }
+                ]
+            },
+            "method": []
+        },
+        "requestBody": {
+            "description": "New user",
+            "required": true,
+            "validation": false,
+            "entity": "App\\User"
+        }
+    }
+]

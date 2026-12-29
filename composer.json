@@ -1,0 +1,68 @@
+{
+  "name": "roman3349/rector-contribute",
+  "description": "Rector rules for upgrading Contributte packages (Apitte, Sentry).",
+  "keywords": [
+    "rector",
+    "upgrade",
+    "apitte",
+    "sentry",
+    "nette",
+    "contributte"
+  ],
+  "type": "rector-extension",
+  "license": "MIT",
+  "homepage": "https://github.com/Roman3349/rector-contribute",
+  "authors": [
+    {
+      "name": "Roman Ondráček",
+      "homepage": "https://github.com/Roman3349"
+    }
+  ],
+  "require": {
+    "php": ">=8.2",
+    "rector/rector": "^2.9.3"
+  },
+  "require-dev": {
+    "contributte/apitte": "^0.13 || ^0.14",
+    "contributte/phpstan": "^0.3.1",
+    "contributte/qa": "^0.4",
+    "contributte/sentry": "^0.5.1 || ^0.6",
+    "phpunit/phpunit": "^11.5"
+  },
+  "autoload": {
+    "psr-4": {
+      "Contributte\\Rector\\": [
+        "rules",
+        "src"
+      ]
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Tests\\": "tests",
+      "Tests\\Rules\\": "rules-tests"
+    }
+  },
+  "minimum-stability": "dev",
+  "prefer-stable": true,
+  "config": {
+    "sort-packages": true,
+    "allow-plugins": {
+      "dealerdirect/phpcodesniffer-composer-installer": true
+    },
+    "policy": {
+      "advisories": {
+        "ignore-id": [
+          "PKSA-qz5h-s97t-93cd",
+          "PKSA-y7t4-gb29-t6xq",
+          "PKSA-7fp1-zqng-d624"
+        ]
+      }
+    }
+  },
+  "extra": {
+    "branch-alias": {
+      "dev-master": "0.1.x-dev"
+    }
+  }
+}

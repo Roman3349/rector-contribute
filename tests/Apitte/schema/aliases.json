@@ -1,0 +1,71 @@
+[
+    {
+        "handler": {
+            "class": "Tests\\Rules\\Apitte\\Rector\\ClassMethod\\AnnotationsToAttributesRector\\Fixture\\Aliased",
+            "method": "fqn"
+        },
+        "id": null,
+        "tags": [],
+        "methods": [
+            "DELETE"
+        ],
+        "mask": "/aliased/fqn",
+        "parameters": [],
+        "responses": {
+            "204": {
+                "code": "204",
+                "description": "Deleted"
+            }
+        },
+        "negotiations": [],
+        "attributes": {
+            "pattern": "/aliased/fqn"
+        },
+        "openApi": {
+            "controller": [],
+            "method": []
+        }
+    },
+    {
+        "handler": {
+            "class": "Tests\\Rules\\Apitte\\Rector\\ClassMethod\\AnnotationsToAttributesRector\\Fixture\\Aliased",
+            "method": "detail"
+        },
+        "id": null,
+        "tags": [],
+        "methods": [
+            "GET"
+        ],
+        "mask": "/aliased/{id}",
+        "parameters": {
+            "id": {
+                "name": "id",
+                "type": "int",
+                "description": null,
+                "in": "path",
+                "required": true,
+                "allowEmpty": false,
+                "deprecated": false,
+                "enum": null
+            }
+        },
+        "responses": {
+            "200": {
+                "code": "200",
+                "description": "Success"
+            },
+            "500": {
+                "code": "500",
+                "description": "Aliased class"
+            }
+        },
+        "negotiations": [],
+        "attributes": {
+            "pattern": "/aliased/(?P<id>[^/]+)"
+        },
+        "openApi": {
+            "controller": [],
+            "method": []
+        }
+    }
+]
